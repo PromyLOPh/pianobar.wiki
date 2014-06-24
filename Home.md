@@ -1,3 +1,3 @@
 ## Install instructions
 
-* [Ubuntu](../Compiling-on-Ubuntu)
+* [Ubuntu](Compiling-on-Ubuntu)
