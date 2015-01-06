@@ -9,3 +9,5 @@ The following commands build a stripped down version of ffmpeg containing only c
 make
 make install
 ```
+
+NOTE: If you are compiling ffmpeg for use with Pandora One (enhanced audio), then you additionally need to add the --enable-demuxer=mp3 --enable-decoder=mp3 configuration options when running ./configure.
