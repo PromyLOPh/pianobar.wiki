@@ -14,4 +14,5 @@
 
 ## Extra
 You can remove all the installed packages for the compilation, with
+
     yum history undo last
