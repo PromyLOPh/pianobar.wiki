@@ -7,3 +7,6 @@
 * [Ubuntu](Compiling-on-Ubuntu)
 
 * [Minimal ffmpeg](ffmpeg)
+
+# Configuration
+* [Configuration](Configuration)
