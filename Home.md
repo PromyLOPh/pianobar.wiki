@@ -5,7 +5,7 @@
 # Install instructions
 
 * [Ubuntu](Compiling-on-Ubuntu)
-
+* [Fedora](Compiling-on-Fedora)
 * [Minimal ffmpeg](ffmpeg)
 
 # Configuration
