@@ -1,5 +1,5 @@
 ## Install needed packages for compilation
-    yum install coreutils gcc-c++ json-c-devel \
+    yum install curl-devel coreutils gcc-c++ json-c-devel \
                 libgcrypt-devel libao-devel gnutls-devel \
                 ffmpeg-devel libmad-devel faad2-devel
 
